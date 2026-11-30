@@ -1,0 +1,25 @@
+LA ESPADA DE BOLIVAR - una aventura en South Park
+Equipo #29 - Informatica II - Juan Camilo Restrepo Cepeda y Dorian Restrepo Velez
+
+COMO JUGAR
+  Doble clic en LaEspadaDeBolivar.exe. No mueva el .exe fuera de esta carpeta:
+  necesita la carpeta "assets" y las DLL que estan a su lado.
+
+CONTROLES
+  A / D (flechas)   Caminar (Shift corre)
+  Espacio           Saltar (en un toldo, saltar cuando la lona esta mas hundida lanza mas alto)
+  W (flecha arriba) Subir escaleras; en el aire, con el paraguas, caer despacio
+  S (flecha abajo)  Agacharse o bajar escaleras
+  E                 Interactuar: armario, puerta con llave, vitrina, barricada
+  Q                 Habilidad: papas de Cartman / capa de aluminio de Butters
+  Mouse             Nivel 1: mantener clic para apuntar una piedra y soltar para lanzarla
+  H                 Pista del walkie-talkie
+  P o Esc           Pausa
+  F1 / F2           Conos de vision / colisiones
+  M                 Silenciar o activar el sonido
+  Flechas arriba/abajo en la seleccion: dificultad del Nivel 1 (Facil, Normal, Dificil)
+
+COMO SE GANA
+  Nivel 1: llave (alcoba), puerta con llave del comedor, romper la vitrina y salir por el porton con la espada.
+           Hay 4 minutos y 3 capturas.
+  Nivel 2: correr por las calles hasta el carro de escape sin soltar la espada; detras viene un frente de soldados.
