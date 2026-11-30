@@ -1,0 +1,56 @@
+{
+  "personaje": "cartman_dictador",
+  "frame_width": 128,
+  "frame_height": 128,
+  "columnas": 6,
+  "orientacion": "derecha",
+  "pies_x": 64,
+  "pies_y": 122,
+  "animaciones": {
+    "idle": {
+      "fila": 0,
+      "frames": 4,
+      "fps": 5
+    },
+    "walk": {
+      "fila": 1,
+      "frames": 6,
+      "fps": 10
+    },
+    "run": {
+      "fila": 2,
+      "frames": 6,
+      "fps": 14
+    },
+    "jump": {
+      "fila": 3,
+      "frames": 3,
+      "fps": 8
+    },
+    "crouch": {
+      "fila": 4,
+      "frames": 2,
+      "fps": 6
+    },
+    "climb": {
+      "fila": 5,
+      "frames": 4,
+      "fps": 8
+    },
+    "throw": {
+      "fila": 6,
+      "frames": 3,
+      "fps": 12
+    },
+    "hurt": {
+      "fila": 7,
+      "frames": 3,
+      "fps": 8
+    },
+    "capture": {
+      "fila": 8,
+      "frames": 2,
+      "fps": 4
+    }
+  }
+}
